@@ -5,7 +5,7 @@
  "release_jst": "2026-12-10T22:30+0900",
  "release_label": "12/10（木）22:30",
  "ref_month": "2026年11月分",
- "countdown_days": 1,
+ "countdown_days": 0,
  "stat": "前回（9月） 総合 +3.7% ｜ 前月比 +0.4%",
  "series": {
   "総合": [
@@ -59,7 +59,7 @@
    }
   ]
  },
- "generated_at": "2026-12-09 23:58 JST",
+ "generated_at": "2026-12-10 03:57 JST",
  "forecast": {
   "ref_month": "2026-11",
   "values": {
