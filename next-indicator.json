@@ -1,71 +1,71 @@
 {
- "indicator": "cpi",
- "name": "米CPI",
- "sub": "消費者物価指数",
- "release_jst": "2026-12-10T22:30+0900",
- "release_label": "12/10（木）22:30",
+ "indicator": "ppi",
+ "name": "米PPI",
+ "sub": "生産者物価指数（最終需要）",
+ "release_jst": "2026-12-15T22:30+0900",
+ "release_label": "12/15（火）22:30",
  "ref_month": "2026年11月分",
- "countdown_days": 0,
- "stat": "前回（9月） 総合 +3.7% ｜ 前月比 +0.4%",
+ "countdown_days": 5,
+ "stat": "前回（9月） 総合 +6.3% ｜ 前月比 +1.1%",
  "series": {
   "総合": [
    {
-    "date": "2025-09",
-    "value": 3.023
+    "date": "2025-10",
+    "value": 2.835
    },
    {
     "date": "2025-11",
-    "value": 2.696
+    "value": 3.141
    },
    {
     "date": "2025-12",
-    "value": 2.653
+    "value": 3.136
    },
    {
     "date": "2026-01",
-    "value": 2.391
+    "value": 3.076
    },
    {
     "date": "2026-02",
-    "value": 2.434
+    "value": 3.366
    },
    {
     "date": "2026-03",
-    "value": 3.286
+    "value": 4.285
    },
    {
     "date": "2026-04",
-    "value": 3.779
+    "value": 5.698
    },
    {
     "date": "2026-05",
-    "value": 4.167
+    "value": 5.923
    },
    {
     "date": "2026-06",
-    "value": 3.464
+    "value": 5.59
    },
    {
     "date": "2026-07",
-    "value": 3.304
+    "value": 4.936
    },
    {
     "date": "2026-08",
-    "value": 3.353
+    "value": 5.613
    },
    {
     "date": "2026-09",
-    "value": 3.717
+    "value": 6.338
    }
   ]
  },
- "generated_at": "2026-12-10 19:57 JST",
+ "generated_at": "2026-12-10 23:57 JST",
  "forecast": {
   "ref_month": "2026-11",
   "values": {
-   "総合": 3.8
+   "総合": 5.9
   },
-  "basis": "FMP経済カレンダーのストリートコンセンサス+3.8%（Nowflation 12/1付ブリーフ。Cleveland Fedナウキャスト3.79%、Kalshi市場予想3.7%）を自身の見立てとして採用",
-  "made_at": "2026-12-05 00:07 JST"
+  "basis": "Continuum Economicsプレビュー（12/7更新、エネルギー反落で前月比-0.1%・前年比5.9%、10月6.5%から低下）を自身の見立てとして採用",
+  "made_at": "2026-12-10 23:57 JST"
  }
 }
