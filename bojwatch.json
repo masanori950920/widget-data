@@ -1,7 +1,7 @@
 {
  "current": {
   "date": "2026-12-15",
-  "as_of": "Data as of 2026/12/15 03:59 JST",
+  "as_of": "Data as of 2026/12/15 07:48 JST",
   "current_rate": 1.25,
   "bands": [
    "1.50",
@@ -104,8 +104,8 @@
   ]
  },
  "baseline": {
-  "date": "2026-12-13",
-  "as_of": "Data as of 2026/12/13 07:24 JST",
+  "date": "2026-12-14",
+  "as_of": "Data as of 2026/12/14 07:30 JST",
   "current_rate": 1.25,
   "bands": [
    "1.50",
@@ -207,5 +207,5 @@
    }
   ]
  },
- "generated_at": "2026-12-15T03:59:15+09:00"
+ "generated_at": "2026-12-15T07:58:10+09:00"
 }
