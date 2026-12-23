@@ -5,7 +5,7 @@
  "release_jst": "2027-01-08T22:30+0900",
  "release_label": "1/8（金）22:30",
  "ref_month": "2026年12月分",
- "countdown_days": 16,
+ "countdown_days": 15,
  "stat": "前回（11月） -0.6万人 ｜ 失業率 4.0%",
  "series": {
   "雇用者数増減": [
@@ -59,7 +59,7 @@
    }
   ]
  },
- "generated_at": "2026-12-23 23:59 JST",
+ "generated_at": "2026-12-24 03:57 JST",
  "forecast": {
   "ref_month": "2026-12",
   "values": {
