@@ -5,7 +5,7 @@
  "release_jst": "2027-01-06T00:00+0900",
  "release_label": "1/6（水）00:00",
  "ref_month": "2026年11月分",
- "countdown_days": 13,
+ "countdown_days": 12,
  "stat": "前回（10月） 774万件（前月差 +21万件）",
  "series": {
   "求人件数": [
@@ -59,7 +59,7 @@
    }
   ]
  },
- "generated_at": "2026-12-24 23:57 JST",
+ "generated_at": "2026-12-25 03:57 JST",
  "forecast": {
   "ref_month": "2026-11",
   "values": {
