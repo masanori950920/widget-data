@@ -1,7 +1,7 @@
 {
  "current": {
   "date": "2027-01-01",
-  "as_of": "Data as of 2027/01/01 19:35 JST",
+  "as_of": "Data as of 2027/01/01 23:05 JST",
   "current_rate": 1.5,
   "bands": [
    "1.50",
@@ -205,5 +205,5 @@
    }
   ]
  },
- "generated_at": "2027-01-01T19:58:33+09:00"
+ "generated_at": "2027-01-01T23:57:37+09:00"
 }
